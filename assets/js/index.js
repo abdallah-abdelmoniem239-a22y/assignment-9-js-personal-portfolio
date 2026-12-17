@@ -300,6 +300,8 @@ if (colorsGrid) {
 var savedFont = localStorage.getItem("portfolio-font");
 if (savedFont) {
   applyFont(savedFont);
+} else {
+  applyFont("tajawal");
 }
 
 var savedPaletteStr = localStorage.getItem("portfolio-palette");
